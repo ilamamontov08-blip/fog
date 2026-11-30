@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="darkreader-lock">
+    <meta name="yandex-verification" content="56a5ffb3668fb7ea" />
+    <meta name="color-scheme" content="light dark">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецепты</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="modal.css">
+    <link rel="stylesheet" href="cards.css">
+    <script src="modal.js" defer></script>
+    <script src="request-form.js" defer></script>
+    <script src="cards.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="header">
+        <h1 class="logo">ШАПКА</h1>
+        <div class="header-nav">
+            <button id="about-btn" class="header-btn">О нас</button>
+            <button id="request-btn" class="header-btn header-btn-accent">Оставить заявку</button>
+        </div>
+    </div>
+    <div class="search-box">
+        <div class="input-wrapper">
+            <input type="text" id="search-input" placeholder="Найти рецепт...">
+            <button type="submit" class="send-btn">найти</button>
+        </div>
+        <div id="box-categories">
+            <button id="cat-first" class="button-categories">первое</button>
+            <button id="cat-second" class="button-categories">второе</button>
+            <button id="cat-salads" class="button-categories">салаты</button>
+            <button id="cat-desserts" class="button-categories">десерты</button>
+            <button id="cat-drinks" class="button-categories">напитки</button>
+            <button id="cat-other" class="button-categories">остальное</button>
+        </div>
+    </div>
+
+    <main id="recipes-grid" class="recipes-grid"></main>
+    <main id="recipes-grid" class="recipes-grid"></main>
+
+    
+    <section id="recipe-page" class="recipe-page" hidden aria-live="polite"></section>
+</body>
+
+</html>
